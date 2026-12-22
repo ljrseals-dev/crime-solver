@@ -1,0 +1,10 @@
+services:
+  api:
+    build: .
+    ports: ["8080:8080"]
+    env_file: .env
+    command: uvicorn src.api.main:app --host 0.0.0.0 --port 8080
+  simulator:
+    build: .
+    env_file: .env
+    command: python scripts/run_simulation.py --scenario rush-hour --seed 42

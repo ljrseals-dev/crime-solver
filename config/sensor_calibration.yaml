@@ -1,0 +1,12 @@
+version: "2026.11.3"
+defaults:
+  fov_deg: 58.0
+  range_m: 420
+  bearing_noise_deg: 0.8
+  range_noise_m: 12.0
+  latency_ms: 180
+  audio_tdoa_noise_ms: 2.5
+redaction:
+  faces: true
+  plates: true
+  retain_pii_days: 0

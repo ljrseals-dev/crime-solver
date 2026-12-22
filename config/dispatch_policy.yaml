@@ -1,0 +1,7 @@
+codes:
+  1: {priority: 1, units: 1, sla_sec: 300}
+  2: {priority: 2, units: 1, sla_sec: 240}
+  3: {priority: 3, units: 2, sla_sec: 180}
+queue:
+  max_age_sec: 900
+  escalation_after_sec: 420

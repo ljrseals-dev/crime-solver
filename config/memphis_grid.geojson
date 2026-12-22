@@ -1,0 +1,10 @@
+{
+  "type": "FeatureCollection",
+  "name": "memphis_sectors",
+  "features": [
+    {"type":"Feature","properties":{"sector":"Sector 1","precinct":"Precinct 1"},"geometry":{"type":"Polygon","coordinates":[[[-90.10,35.18],[-90.06,35.18],[-90.06,35.14],[-90.10,35.14],[-90.10,35.18]]]}},
+    {"type":"Feature","properties":{"sector":"Sector 2","precinct":"Precinct 2"},"geometry":{"type":"Polygon","coordinates":[[[-90.06,35.18],[-90.02,35.18],[-90.02,35.14],[-90.06,35.14],[-90.06,35.18]]]}},
+    {"type":"Feature","properties":{"sector":"Sector 3","precinct":"Precinct 3"},"geometry":{"type":"Polygon","coordinates":[[[-90.10,35.14],[-90.06,35.14],[-90.06,35.10],[-90.10,35.10],[-90.10,35.14]]]}},
+    {"type":"Feature","properties":{"sector":"Sector 4","precinct":"Precinct 4"},"geometry":{"type":"Polygon","coordinates":[[[-90.06,35.14],[-90.02,35.14],[-90.02,35.10],[-90.06,35.10],[-90.06,35.14]]]}}
+  ]
+}
